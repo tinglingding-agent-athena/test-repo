@@ -1,0 +1,3 @@
+# Todo List Application
+# No external dependencies required!
+# tkinter comes built-in with Python
